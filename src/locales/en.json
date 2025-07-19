@@ -285,5 +285,14 @@
   "Your Current Plan": "Your Current Plan",
   "Renew Plan": "Renew Plan",
   "Change Plan": "Change Plan",
-  "Subscribe": "Subscribe"
+  "Subscribe": "Subscribe",
+  "home": "Home",
+  "services": "Services",
+  "plans": "Prices",
+  "contact": "Contact",
+  "sign_in": "Sign in",
+  "sign_up": "Sign Up",
+  "blog": "Blog",
+  "explanations": "Explanations",
+  "describtionforprice": "Simple pricing. No hidden fees. Advanced features for you business."
 }

@@ -6,10 +6,13 @@ import { Link } from "react-router-dom";
 // Import Images
 import logodark from "../../../assets/images/zentra_logo_high_quality.png";
 import logolight from "../../../assets/images/logo-light.png";
+import LanguageDropdown from "../../../Components/Common/LanguageDropdown";
+import { useTranslation } from "react-i18next";
 
 const Navbar = () => {
   const [isOpenMenu, setisOpenMenu] = useState(false);
   const [navClass, setnavClass] = useState("");
+  const { t } = useTranslation();
 
   const toggle = () => setisOpenMenu(!isOpenMenu);
 
@@ -69,13 +72,13 @@ const Navbar = () => {
               src={logodark}
               className="card-logo card-logo-dark"
               alt="logo dark"
-              height="50"
+              height="60"
             />
             <img
               src={logolight}
               className="card-logo card-logo-light"
               alt="logo light"
-              height="50"
+              height="60"
             />
           </Link>
 
@@ -99,46 +102,66 @@ const Navbar = () => {
           >
             <Scrollspy
               offset={-18}
-              items={["hero", "services", "plans", "contact"]}
+              items={[
+                "hero",
+                "blog",
+                "explanations",
+                "services",
+                "plans",
+                "contact",
+              ]}
               currentClassName="active"
               className="navbar-nav mx-auto mt-2 mt-lg-0"
               id="navbar-example"
             >
               <li className="nav-item">
                 <NavLink className="fs-14 active" href="#hero">
-                  Home
+                  {t("home")}
                 </NavLink>
               </li>
               <li className="nav-item">
                 <NavLink className="fs-14" href="#services">
-                  Services
+                  {t("services")}
                 </NavLink>
               </li>
               <li className="nav-item">
                 <NavLink className="fs-14" href="#plans">
-                  Plans
+                  {t("plans")}
                 </NavLink>
               </li>
               <li className="nav-item">
-                <NavLink className="fs-14" href="#contact">
-                  Contact
+                <NavLink className="fs-14" href="#blog">
+                  {t("blog")}
                 </NavLink>
               </li>
+              <li className="nav-item">
+                <NavLink className="fs-14" href="#explanations">
+                  {t("explanations")}
+                </NavLink>
+              </li>
+              {/* <li className="nav-item">
+                <NavLink className="fs-14" href="#contact">
+                  {t("contact")}
+                </NavLink>
+              </li> */}
             </Scrollspy>
-            <div className="">
+
+            <div className="d-flex align-items-center gap-2">
+              <LanguageDropdown />
               <Link
                 target="_blank"
                 to="https://zentra-msg-one.vercel.app/login"
                 className="btn btn-link fw-medium text-decoration-none text-body"
               >
-                Sign in
+                {t("sign_in")}
               </Link>
               <Link
                 target="_blank"
                 to="https://zentra-msg-one.vercel.app/signup"
-                className="btn btn-primary"
+                className="btn"
+                style={{ backgroundColor: "#199F74", color: "white" }}
               >
-                Sign Up
+                {t("sign_up")}
               </Link>
             </div>
           </Collapse>

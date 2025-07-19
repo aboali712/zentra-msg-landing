@@ -1,8 +1,12 @@
 import React, { useState } from "react";
 import { Card, CardBody, Col, Container, Row, Spinner } from "reactstrap";
 import { usePlans } from "../../../hooks/usePlans";
+import { useTranslation } from "react-i18next";
+import useLangDirection from "../../../hooks/useLangDirection";
 
 const Plans = () => {
+  const { t } = useTranslation();
+  const { direction } = useLangDirection();
   const [isMonthly, setIsMonthly] = useState(true);
   const durationType = isMonthly ? "month" : "year";
   const { data: plansData, isLoading } = usePlans(durationType);
@@ -30,19 +34,18 @@ const Plans = () => {
             <Col lg={8}>
               <div className="text-center mb-5">
                 <h3 className="mb-3 fw-semibold">
-                  Choose the plan that's right for you
+                  {t("Choose the plan that's right for you")}
                 </h3>
-                <p className="text-muted mb-4">
-                  Simple pricing. No hidden fees. Advanced features for you
-                  business.
-                </p>
+                <p className="text-muted mb-4">{t("describtionforprice")}</p>
 
                 <div className="d-flex justify-content-center align-items-center">
                   <div>
-                    <h5 className="fs-14 mb-0">Month</h5>
+                    <h5 className="fs-14 mb-0">{t("Month")}</h5>
                   </div>
                   <div
-                    className="form-check form-switch fs-20 ms-3"
+                    className={`form-check form-switch fs-20 ms-3 ${
+                      direction === "rtl" ? "p-0" : ""
+                    }`}
                     onClick={() => setIsMonthly(!isMonthly)}
                   >
                     <input
@@ -58,12 +61,7 @@ const Plans = () => {
                     ></label>
                   </div>
                   <div>
-                    <h5 className="fs-14 mb-0">
-                      Annual{" "}
-                      <span className="badge bg-success-subtle text-success">
-                        Save 20%
-                      </span>
-                    </h5>
+                    <h5 className="fs-14 mb-0">{t("Annual")}</h5>
                   </div>
                 </div>
               </div>
@@ -79,8 +77,8 @@ const Plans = () => {
                   }`}
                 >
                   {plan.is_popular && (
-                    <div className="ribbon-two ribbon-two-danger">
-                      <span>Popular</span>
+                    <div className="ribbon-two ribbon-two-danger fs-10">
+                      <span>{t("Popular")}</span>
                     </div>
                   )}
                   <CardBody className="p-4 m-2">
@@ -89,11 +87,11 @@ const Plans = () => {
                         <h5 className="mb-1 fw-semibold">{plan.name}</h5>
                         <p className="text-muted mb-0">
                           {plan.duration_type === "month"
-                            ? "Monthly Plan"
-                            : "Annual Plan"}
+                            ? t("Monthly Plan")
+                            : t("Annual Plan")}
                         </p>
                       </div>
-                      <div className="avatar-sm">
+                      {/* <div className="avatar-sm">
                         <div className="avatar-title bg-light rounded-circle text-primary">
                           <i
                             className={`ri-${
@@ -102,6 +100,19 @@ const Plans = () => {
                                 : "stack"
                             }-fill fs-20`}
                           ></i>
+                        </div>
+                      </div> */}
+                      <div className="flex-shrink-0 me-3">
+                        <div className="avatar-sm icon-effect">
+                          <div className="avatar-title bg-transparent text-success rounded-circle">
+                            <i
+                              className={`ri-${
+                                plan.duration_type === "month"
+                                  ? "book-mark"
+                                  : "stack"
+                              }-fill fs-36`}
+                            ></i>
+                          </div>
                         </div>
                       </div>
                     </div>
@@ -114,7 +125,10 @@ const Plans = () => {
                           {plan.price}
                         </span>{" "}
                         <span className="fs-13 text-muted">
-                          /{plan.duration_type}
+                          /
+                          {plan.duration_type === "month"
+                            ? t("Month")
+                            : t("Year")}
                         </span>
                       </h1>
                     </div>
@@ -145,7 +159,7 @@ const Plans = () => {
                           onClick={handleGetStarted}
                           className="btn btn-soft-success w-100"
                         >
-                          Get Started
+                          {t("Get Started")}
                         </button>
                       </div>
                     </div>

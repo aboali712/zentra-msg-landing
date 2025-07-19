@@ -20,42 +20,59 @@ import minimalDemo from "../../../assets/images/demos/minimal.png";
 import creativeDemo from "../../../assets/images/demos/creative.png";
 import modernDemo from "../../../assets/images/demos/modern.png";
 import interactiveDemo from "../../../assets/images/demos/interactive.png";
+import { useTranslation } from "react-i18next";
+import useLangDirection from "../../../hooks/useLangDirection";
 
 const Home = () => {
+  const { t, i18n } = useTranslation();
+  const { direction } = useLangDirection();
+
   return (
     <React.Fragment>
-      <section className="section pb-0 hero-section" id="hero">
+      <section className="section pb-8 hero-section" id="hero">
         <div className="bg-overlay bg-overlay-pattern"></div>
         <Container>
           <Row className="justify-content-center">
             <Col lg={8} sm={10}>
               <div className="text-center mt-lg-5 pt-5">
                 <h1 className="display-6 fw-semibold mb-3 lh-base">
-                  The better way to manage your website with{" "}
-                  <span className="text-success">Velzon </span>
+                  <span className="text-success">ZentraMSG</span>{" "}
+                  {t(
+                    "offers a full-featured WhatsApp API — send and receive messages seamlessly from any system."
+                  )}
                 </h1>
                 <p className="lead text-muted lh-base">
-                  Velzon is a fully responsive, multipurpose and premium
-                  Bootstrap 5 Admin & Dashboard Template built in multiple
-                  frameworks.
+                  {t(
+                    "Activate your platform in minutes and start sending and receiving WhatsApp messages seamlessly via HTTP API."
+                  )}
                 </p>
 
                 <div className="d-flex gap-2 justify-content-center mt-4">
                   <Link
                     target="_blank"
                     to="https://zentra-msg-one.vercel.app/"
-                    className="btn btn-primary"
+                    className="btn"
+                    style={{ backgroundColor: "#102f50", color: "white" }}
                   >
-                    Get Started{" "}
-                    <i className="ri-arrow-right-line align-middle ms-1"></i>
+                    {t("Get Started")}{" "}
+                    {direction === "rtl" ? (
+                      <i className="ri-arrow-left-line align-middle ms-1"></i>
+                    ) : (
+                      <i className="ri-arrow-right-line align-middle ms-1"></i>
+                    )}
                   </Link>
-                  <a href="#plans" className="btn btn-danger">
-                    View Plans <i className="ri-eye-line align-middle ms-1"></i>
+                  <a
+                    href="#plans"
+                    className="btn"
+                    style={{ backgroundColor: "#199f74", color: "white" }}
+                  >
+                    {t("View Plans")}{" "}
+                    <i className="ri-eye-line align-middle ms-1"></i>
                   </a>
                 </div>
               </div>
 
-              <div className="mt-4 mt-sm-5 pt-sm-5 mb-sm-n5 demo-carousel">
+              {/* <div className="mt-4 mt-sm-5 pt-sm-5 mb-sm-n5 demo-carousel">
                 <div className="demo-img-patten-top d-none d-sm-block">
                   <img
                     src={imgpattern}
@@ -123,12 +140,12 @@ const Home = () => {
                     />
                   </SwiperSlide>
                 </Swiper>
-              </div>
+              </div> */}
             </Col>
           </Row>
         </Container>
 
-        <div className="position-absolute start-0 end-0 bottom-0 hero-shape-svg">
+        {/* <div className="position-absolute start-0 end-0 bottom-0 hero-shape-svg">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             version="1.1"
@@ -139,7 +156,7 @@ const Home = () => {
               <path d="M 0,118 C 288,98.6 1152,40.4 1440,21L1440 140L0 140z"></path>
             </g>
           </svg>
-        </div>
+        </div> */}
       </section>
     </React.Fragment>
   );
