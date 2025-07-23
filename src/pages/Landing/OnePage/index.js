@@ -4,7 +4,6 @@ import Navbar from "./navbar";
 import Home from "./home";
 import Client from "./client";
 import Services from "./services";
-import Features from "./features";
 import Plans from "./plans";
 import Faqs from "./faq";
 import WorkProcess from "./workProcess";
@@ -51,7 +50,8 @@ const Index = () => {
         <Footer />
         <button
           onClick={() => toTop()}
-          className="btn btn-danger btn-icon landing-back-top"
+          style={{ backgroundColor: "#199f74", color: "white" }}
+          className="btn btn-icon landing-back-top"
           id="back-to-top"
         >
           <i className="ri-arrow-up-line"></i>

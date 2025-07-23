@@ -1,14 +1,11 @@
 import React, { useEffect } from "react";
 import "./assets/scss/themes.scss"; // Always import LTR
 import Route from "./Routes";
-import fakeBackend from "./helpers/AuthType/fakeBackend";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { useLanguageHeader } from "./hooks/useLanguageHeader";
 import { Provider } from "react-redux";
 import { PersistGate } from "redux-persist/integration/react";
 import store, { persistor } from "./store";
-
-fakeBackend();
 
 // Create a new QueryClient instance
 const queryClient = new QueryClient({

@@ -130,20 +130,28 @@ const Navbar = () => {
                 </NavLink>
               </li>
               <li className="nav-item">
-                <NavLink className="fs-14" href="#blog">
+                <NavLink
+                  target="_blank"
+                  className="fs-14"
+                  href="https://blog.zentramsg.com"
+                >
                   {t("blog")}
                 </NavLink>
               </li>
               <li className="nav-item">
-                <NavLink className="fs-14" href="#explanations">
+                <NavLink
+                  target="_blank"
+                  className="fs-14"
+                  href="https://doc.zentramsg.com"
+                >
                   {t("explanations")}
                 </NavLink>
               </li>
-              {/* <li className="nav-item">
+              <li className="nav-item">
                 <NavLink className="fs-14" href="#contact">
                   {t("contact")}
                 </NavLink>
-              </li> */}
+              </li>
             </Scrollspy>
 
             <div className="d-flex align-items-center gap-2">

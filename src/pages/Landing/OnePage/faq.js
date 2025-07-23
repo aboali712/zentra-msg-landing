@@ -366,7 +366,7 @@ const Faqs = () => {
                       onClick={t_col10}
                       style={{ cursor: "pointer" }}
                     >
-                      {t("Is ZentraMSG compliant with WhatsApp’s policy?")}
+                      {t("Is ZentraMSG compliant with WhatsApp's policy?")}
                     </button>
                   </h2>
                   <Collapse isOpen={col12} className="accordion-collapse">
