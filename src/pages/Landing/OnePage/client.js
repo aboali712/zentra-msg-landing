@@ -11,12 +11,12 @@ import { Pagination, Autoplay } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 
 // Import Images
-import amazon from "../../../assets/images/clients/amazon.svg";
-import walmart from "../../../assets/images/clients/walmart.svg";
-import lenovo from "../../../assets/images/clients/lenovo.svg";
-import paypal from "../../../assets/images/clients/paypal.svg";
-import shopify from "../../../assets/images/clients/shopify.svg";
-import verizon from "../../../assets/images/clients/verizon.svg";
+import client1 from "../../../assets/images/clients/client1.jpeg";
+import client2 from "../../../assets/images/clients/client2.jpeg";
+import client3 from "../../../assets/images/clients/client3.jpeg";
+import client4 from "../../../assets/images/clients/client4.jpeg";
+import client5 from "../../../assets/images/clients/client5.jpeg";
+import client6 from "../../../assets/images/clients/client6.jpeg";
 import { useTranslation } from "react-i18next";
 
 const Client = () => {
@@ -58,7 +58,7 @@ const Client = () => {
                   <SwiperSlide>
                     <div className="client-images">
                       <img
-                        src={amazon}
+                        src={client1}
                         alt="client-img"
                         className="mx-auto img-fluid d-block"
                       />
@@ -67,7 +67,7 @@ const Client = () => {
                   <SwiperSlide>
                     <div className="client-images">
                       <img
-                        src={walmart}
+                        src={client2}
                         alt="client-img"
                         className="mx-auto img-fluid d-block"
                       />
@@ -76,7 +76,7 @@ const Client = () => {
                   <SwiperSlide>
                     <div className="client-images">
                       <img
-                        src={lenovo}
+                        src={client3}
                         alt="client-img"
                         className="mx-auto img-fluid d-block"
                       />
@@ -85,7 +85,7 @@ const Client = () => {
                   <SwiperSlide>
                     <div className="client-images">
                       <img
-                        src={paypal}
+                        src={client4}
                         alt="client-img"
                         className="mx-auto img-fluid d-block"
                       />
@@ -94,7 +94,7 @@ const Client = () => {
                   <SwiperSlide>
                     <div className="client-images">
                       <img
-                        src={shopify}
+                        src={client5}
                         alt="client-img"
                         className="mx-auto img-fluid d-block"
                       />
@@ -103,7 +103,7 @@ const Client = () => {
                   <SwiperSlide>
                     <div className="client-images">
                       <img
-                        src={verizon}
+                        src={client6}
                         alt="client-img"
                         className="mx-auto img-fluid d-block"
                       />

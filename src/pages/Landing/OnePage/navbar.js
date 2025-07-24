@@ -67,7 +67,7 @@ const Navbar = () => {
         id="navbar"
       >
         <Container>
-          <Link className="navbar-brand" to="/index">
+          <a className="navbar-brand" href="/">
             <img
               src={logodark}
               className="card-logo card-logo-dark"
@@ -80,7 +80,7 @@ const Navbar = () => {
               alt="logo light"
               height="60"
             />
-          </Link>
+          </a>
 
           <NavbarToggler
             className="navbar-toggler py-0 fs-20 text-body"

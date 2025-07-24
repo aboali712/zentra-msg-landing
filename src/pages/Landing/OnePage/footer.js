@@ -18,7 +18,7 @@ const Footer = () => {
             <Col lg={4} className="mt-4">
               <div>
                 <div>
-                  <Link className="navbar-brand" to="/index">
+                  <a className="navbar-brand" href="/">
                     <img
                       src={logolight}
                       className="card-logo card-logo-dark"
@@ -31,7 +31,7 @@ const Footer = () => {
                       alt="logo light"
                       height="60"
                     />
-                  </Link>
+                  </a>
                 </div>
                 <div className="mt-4 fs-13">
                   <p>
@@ -74,7 +74,7 @@ const Footer = () => {
                         <Link
                           target="_blank"
                           className="fs-14"
-                          href="https://blog.zentramsg.com"
+                          to="https://blog.zentramsg.com"
                         >
                           {t("blog")}
                         </Link>
@@ -83,7 +83,7 @@ const Footer = () => {
                         <Link
                           target="_blank"
                           className="fs-14"
-                          href="https://doc.zentramsg.com"
+                          to="https://doc.zentramsg.com"
                         >
                           {t("explanations")}
                         </Link>
@@ -96,15 +96,10 @@ const Footer = () => {
                   <div className="text-muted mt-3">
                     <ul className="list-unstyled ff-secondary footer-list">
                       <li>
-                        <a href="#contact">{t("contact")}</a>
+                        <a href="/privacy-policy">{t("privacy policy")}</a>
                       </li>
                       <li>
-                        <Link to="/privacy-policy">{t("privacy policy")}</Link>
-                      </li>
-                      <li>
-                        <Link to="/terms-conditions">
-                          {t("terms of service")}
-                        </Link>
+                        <a href="/terms-conditions">{t("terms of service")}</a>
                       </li>
                     </ul>
                   </div>

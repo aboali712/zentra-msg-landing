@@ -58,92 +58,9 @@ const Home = () => {
                   </a>
                 </div>
               </div>
-
-              {/* <div className="mt-4 mt-sm-5 pt-sm-5 mb-sm-n5 demo-carousel">
-                <div className="demo-img-patten-top d-none d-sm-block">
-                  <img
-                    src={imgpattern}
-                    className="d-block img-fluid"
-                    alt="..."
-                  />
-                </div>
-                <div className="demo-img-patten-bottom d-none d-sm-block">
-                  <img
-                    src={imgpattern}
-                    className="d-block img-fluid"
-                    alt="..."
-                  />
-                </div>
-                <Swiper
-                  spaceBetween={30}
-                  effect={"fade"}
-                  loop={true}
-                  pagination={{
-                    clickable: true,
-                  }}
-                  autoplay={{ delay: 2000, disableOnInteraction: false }}
-                  modules={[EffectFade, Autoplay]}
-                  className="mySwiper"
-                >
-                  <SwiperSlide className="carousel-inner shadow-lg p-2 bg-white rounded">
-                    <img
-                      src={defaultDemo}
-                      className="d-block w-100"
-                      alt="..."
-                    />
-                  </SwiperSlide>
-                  <SwiperSlide className="carousel-inner shadow-lg p-2 bg-white rounded">
-                    <img src={saasDemo} className="d-block w-100" alt="..." />
-                  </SwiperSlide>
-                  <SwiperSlide className="carousel-inner shadow-lg p-2 bg-white rounded">
-                    <img
-                      src={materialDemo}
-                      className="d-block w-100"
-                      alt="..."
-                    />
-                  </SwiperSlide>
-                  <SwiperSlide className="carousel-inner shadow-lg p-2 bg-white rounded">
-                    <img
-                      src={minimalDemo}
-                      className="d-block w-100"
-                      alt="..."
-                    />
-                  </SwiperSlide>
-                  <SwiperSlide className="carousel-inner shadow-lg p-2 bg-white rounded">
-                    <img
-                      src={creativeDemo}
-                      className="d-block w-100"
-                      alt="..."
-                    />
-                  </SwiperSlide>
-                  <SwiperSlide className="carousel-inner shadow-lg p-2 bg-white rounded">
-                    <img src={modernDemo} className="d-block w-100" alt="..." />
-                  </SwiperSlide>
-                  <SwiperSlide className="carousel-inner shadow-lg p-2 bg-white rounded">
-                    <img
-                      src={interactiveDemo}
-                      className="d-block w-100"
-                      alt="..."
-                    />
-                  </SwiperSlide>
-                </Swiper>
-              </div> */}
             </Col>
           </Row>
         </Container>
-
-        {/* <div className="position-absolute start-0 end-0 bottom-0 hero-shape-svg">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            version="1.1"
-            // xmlns:xlink="http://www.w3.org/1999/xlink"
-            viewBox="0 0 1440 120"
-          >
-            <g mask='url("#SvgjsMask1003")' fill="none">
-              <path d="M 0,118 C 288,98.6 1152,40.4 1440,21L1440 140L0 140z"></path>
-            </g>
-          </svg>
-        </div> */}
       </section>
     </React.Fragment>
   );

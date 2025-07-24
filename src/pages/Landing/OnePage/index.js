@@ -11,7 +11,7 @@ import Contact from "./contact";
 import Footer from "./footer";
 
 const Index = () => {
-  document.title = "Landing | Zentra Msg";
+  document.title = "Zentra Msg";
 
   window.onscroll = function () {
     scrollFunction();
