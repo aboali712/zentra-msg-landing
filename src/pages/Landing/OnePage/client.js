@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 
 import { Col, Container, Row } from "reactstrap";
 
@@ -18,9 +18,21 @@ import client4 from "../../../assets/images/clients/client4.jpeg";
 import client5 from "../../../assets/images/clients/client5.jpeg";
 import client6 from "../../../assets/images/clients/client6.jpeg";
 import { useTranslation } from "react-i18next";
+import useLangDirection from "../../../hooks/useLangDirection";
 
 const Client = () => {
   const { t } = useTranslation();
+  const { direction, currentLang } = useLangDirection();
+  const swiperRef = useRef(null);
+
+  useEffect(() => {
+    // Force Swiper to update when language changes
+    if (swiperRef.current && swiperRef.current.swiper) {
+      swiperRef.current.swiper.changeLanguageDirection(direction);
+      swiperRef.current.swiper.update();
+    }
+  }, [currentLang]);
+
   return (
     <React.Fragment>
       <div className="">
@@ -36,6 +48,9 @@ const Client = () => {
                   {t("leading brands and businesses")}
                 </h5>
                 <Swiper
+                  dir={direction}
+                  ref={swiperRef}
+                  key={currentLang}
                   slidesPerView={4}
                   spaceBetween={30}
                   pagination={false}

@@ -12,7 +12,7 @@ const Plans = () => {
   const { data: plansData, isLoading } = usePlans(durationType);
 
   const handleGetStarted = () => {
-    window.location.href = "https://zentra-msg-one.vercel.app/pages-pricing";
+    window.location.href = "https://admin.zentramsg.com/pages-pricing";
   };
 
   if (isLoading) {

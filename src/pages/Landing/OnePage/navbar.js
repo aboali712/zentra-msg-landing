@@ -158,14 +158,14 @@ const Navbar = () => {
               <LanguageDropdown />
               <Link
                 target="_blank"
-                to="https://zentra-msg-one.vercel.app/login"
+                to="https://admin.zentramsg.com/login"
                 className="btn btn-link fw-medium text-decoration-none text-body"
               >
                 {t("sign_in")}
               </Link>
               <Link
                 target="_blank"
-                to="https://zentra-msg-one.vercel.app/signup"
+                to="https://admin.zentramsg.com/signup"
                 className="btn"
                 style={{ backgroundColor: "#199F74", color: "white" }}
               >

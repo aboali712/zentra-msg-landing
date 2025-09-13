@@ -37,7 +37,7 @@ const Home = () => {
                 <div className="d-flex gap-2 justify-content-center mt-4">
                   <Link
                     target="_blank"
-                    to="https://zentra-msg-one.vercel.app/"
+                    to="https://admin.zentramsg.com"
                     className="btn"
                     style={{ backgroundColor: "#102f50", color: "white" }}
                   >
